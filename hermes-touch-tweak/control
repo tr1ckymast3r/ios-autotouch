@@ -1,0 +1,9 @@
+Package: com.hermes.touch
+Name: HermesTouch
+Version: 1.0
+Architecture: iphoneos-arm
+Description: Minimal HID touch injection tweak for iOS automation
+Maintainer: Hermes
+Author: Hermes
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 14.0)
